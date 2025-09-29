@@ -1,1 +1,1 @@
-console.log('Hello from Clean Code')
+console.log('Hello from Clean Code');
